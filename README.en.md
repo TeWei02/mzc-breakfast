@@ -1,4 +1,8 @@
-# Mei Zhi Chen · Online Ordering System
+<div align="center">
+
+<img src="assets/banner.svg" alt="mzc-breakfast" width="100%"/>
+
+</div>
 
 A self-hosted ordering platform for **Mei Zhi Chen (美之晨)**, a breakfast shop in Yongkang, Tainan. Customers order online → the shop receives orders in a back-office panel → delivery stops are automatically sorted into the shortest route over the real road network → online payment (ECPay) settles automatically. No commission, no dependence on food-delivery platforms.
 

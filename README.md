@@ -1,4 +1,8 @@
-# 美之晨 · 線上點餐系統
+<div align="center">
+
+<img src="assets/banner.svg" alt="mzc-breakfast" width="100%"/>
+
+</div>
 
 [![繁體中文](https://img.shields.io/badge/README-繁體中文-2f81f7?style=flat-square)](README.md) [![English](https://img.shields.io/badge/README-English-6e7781?style=flat-square)](README.en.md)
 
