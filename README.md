@@ -3,6 +3,12 @@
 <img src="assets/banner.svg" alt="mzc-breakfast" width="100%"/>
 
 </div>
+<div align="center">
+
+[![線上試用 Live Demo](https://img.shields.io/badge/線上試用-Live_Demo-0d4f5e?style=for-the-badge&logo=githubpages&logoColor=white)](https://tewei02.github.io/mzc-breakfast/)
+
+</div>
+
 
 [![繁體中文](https://img.shields.io/badge/README-繁體中文-2f81f7?style=flat-square)](README.md) [![English](https://img.shields.io/badge/README-English-6e7781?style=flat-square)](README.en.md)
 

@@ -3,6 +3,12 @@
 <img src="assets/banner.svg" alt="mzc-breakfast" width="100%"/>
 
 </div>
+<div align="center">
+
+[![線上試用 Live Demo](https://img.shields.io/badge/線上試用-Live_Demo-0d4f5e?style=for-the-badge&logo=githubpages&logoColor=white)](https://tewei02.github.io/mzc-breakfast/)
+
+</div>
+
 
 A self-hosted ordering platform for **Mei Zhi Chen (美之晨)**, a breakfast shop in Yongkang, Tainan. Customers order online → the shop receives orders in a back-office panel → delivery stops are automatically sorted into the shortest route over the real road network → online payment (ECPay) settles automatically. No commission, no dependence on food-delivery platforms.
 
